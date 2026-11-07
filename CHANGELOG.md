@@ -2,6 +2,11 @@
 
 What changed on [pearlstation.io](https://pearlstation.io).
 
+## 0.5.2 (2026-11-08)
+
+- **Peryn pool.** Hashrate, workers, payouts and the pool report card for Peryn wallets, Peryn's blocks on the Blocks page, and SRBMiner, BzMiner and OneZeroMiner setup files for its 13 servers.
+- The home page keeps showing the price and network numbers when the exchange or a pool doesn't answer for a moment.
+
 ## 0.5.0 (2026-10-31)
 
 - **PearlStation in Chinese.** The app, home page, pool guide and privacy page are now also in Simplified Chinese (简体中文). It switches by itself for Chinese browsers; change it any time in Settings, the profile menu or with the 中文 / EN button on the home page.
